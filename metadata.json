@@ -1,0 +1,9 @@
+
+{
+  "name": "Dreamy Animator Portfolio",
+  "description": "A high-end, dreamy-themed animation portfolio featuring AI-powered consultation, service showcases, and project highlights with a dark, sophisticated aesthetic.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
